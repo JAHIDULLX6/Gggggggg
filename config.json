@@ -1,0 +1,112 @@
+{
+    "language": "en",
+    "DeveloperMode": false,
+    "autoCreateDB": true,
+    "BOTNAME": "—𝐒𝐀𝐆𝐎𝐑-:)🩶🌷",
+    "PREFIX": ".",
+    "ADMINBOT": [
+        "61581197276223",
+        "61576500657447"
+    ],
+    "NDH": [
+        "61581197276223",
+        "61576500657447"
+    ],
+    "adminOnly": false,
+    "ndhOnly": false,
+    "adminPaOnly": false,
+    "allowInbox": true,
+    "notiGroup": true,
+    "NOTIFICATION": true,
+    "autoClean": true,
+    "commandDisabled": [
+        ""
+    ],
+    "eventDisabled": [
+        ""
+    ],
+    "DATABASE": {
+        "sqlite": {
+            "storage": "data.sqlite"
+        }
+    },
+    "APPSTATEPATH": "appstate.json",
+    "EMAIL": "",
+    "PASSWORD": "",
+    "OTPKEY": "",
+    "FCAOption": {
+        "forceLogin": false,
+        "listenEvents": true,
+        "pauseLog": true,
+        "logLevel": "silent",
+        "selfListen": false,
+        "autoMarkRead": false,
+        "autoMarkDelivery": false,
+        "online": false,
+        "emitReady": true,
+        "autoReconnect": true,
+        "userAgent": "Mozilla/5.0 (Linux; Android 12; SM-A515F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+    },
+    "usePrefix": {
+        "enable": false
+    },
+    "hideNotiMessage": {
+        "commandNotFound": false
+    },
+    "reactBy": {
+        "delete": [
+            "😠",
+            "😡",
+            "🤬",
+            "😾"
+        ],
+        "kick": [
+            "🦵",
+            "🖕",
+            "🦿",
+            "🦶"
+        ]
+    },
+    "autosend": {
+        "enabled": false,
+        "checkIntervalMinutes": 60,
+        "allowInbox": false,
+        "allowGroup": true,
+        "maxMessagesPerDay": 24
+    },
+    "version": "5.0.0",
+    "log": {
+        "enable": true
+    },
+    "menu": {
+        "autoUnsend": true,
+        "delayUnsend": 55
+    },
+    "help": {
+        "autoUnsend": true,
+        "delayUnsend": 120
+    },
+    "work": {
+        "cooldownTime": 1200000
+    },
+    
+    "xidach": {
+        "maxPlayers": 5,
+        "normalWinBonus": 1,
+        "superWinBonus": 2,
+        "epicWinBonus": 4
+    },
+    "loto": {
+        "maxPlayers": 10,
+        "getDelay": 8
+    },
+    "god": {
+        "enable": true
+    },
+    "caesar": {
+        "caeserPassword": "266303"
+    },
+    "adminUpdate": {
+        "sendNoti": true
+    }
+}
